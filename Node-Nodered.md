@@ -20,6 +20,9 @@ This can take 20-30 minutes on the slower Pi versions - please wait.
 - Add shortcut commands
 - Update systemd script
 
+Nodered:
+https://projetsdiy.fr/debuter-node-red-raspberry-pi-installation-autostart/
+
 # Monitoring (always-on):
 pm2 installation and startup: https://pm2.keymetrics.io/docs/usage/quick-start/
 
