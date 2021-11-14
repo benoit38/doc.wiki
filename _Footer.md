@@ -1,3 +1,0 @@
- - [Node](https://github.com/benoit38/doc/wiki/Node)
- - raspberry pi
- - bluetooth
